@@ -546,9 +546,11 @@
    "n": 11,
    "date": "2026-12-02",
    "picks": 1,
-   "eliminated": [],
+   "eliminated": [
+    "cristian"
+   ],
    "immunity": "",
-   "done": false,
+   "done": true,
    "formUrl": "https://forms.gle/EDiEfhvyBTgnhBJ29"
   },
   {
@@ -617,6 +619,15 @@
   {
    "n": 11,
    "date": "2026-12-02",
+   "picks": 1,
+   "eliminated": [],
+   "immunity": "",
+   "done": false,
+   "formUrl": ""
+  },
+  {
+   "n": 12,
+   "date": "2026-12-09",
    "picks": 1,
    "eliminated": [],
    "immunity": "",
